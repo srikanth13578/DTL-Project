@@ -1,0 +1,52 @@
+Source,Destination,Time,Occupancy
+Majestic,Silk Board,08:30 AM,95
+Majestic,Kengeri,09:00 AM,72
+Majestic,Yeshwanthpur,08:00 AM,84
+Majestic,Hebbal,07:45 AM,68
+Majestic,Whitefield,08:45 AM,91
+Majestic,Electronic City,09:15 AM,93
+Majestic,MG Road,08:15 AM,60
+Majestic,Indiranagar,07:30 AM,66
+Majestic,Koramangala,09:00 AM,89
+Majestic,Banashankari,08:20 AM,73
+Silk Board,Electronic City,09:15 AM,91
+Silk Board,Whitefield,08:45 AM,88
+Silk Board,Majestic,06:30 PM,97
+Silk Board,Hebbal,07:00 PM,84
+Silk Board,MG Road,09:30 AM,78
+Whitefield,Majestic,05:30 PM,97
+Whitefield,KR Market,08:00 AM,81
+Whitefield,Marathahalli,07:30 AM,74
+Whitefield,Indiranagar,08:30 AM,69
+Whitefield,Silk Board,06:15 PM,92
+KR Market,Whitefield,06:00 PM,98
+KR Market,Majestic,07:45 AM,82
+KR Market,Jayanagar,08:10 AM,76
+KR Market,Banashankari,09:20 AM,71
+KR Market,Hebbal,08:50 AM,79
+Electronic City,Majestic,08:00 AM,93
+Electronic City,Silk Board,08:20 AM,87
+Electronic City,Koramangala,07:45 AM,75
+Electronic City,Whitefield,06:00 PM,90
+Hebbal,Majestic,08:30 AM,70
+Hebbal,Silk Board,09:10 AM,82
+Hebbal,Yeshwanthpur,07:20 AM,61
+Hebbal,MG Road,08:45 AM,73
+Banashankari,Majestic,08:45 AM,88
+Banashankari,Jayanagar,07:40 AM,59
+Banashankari,KR Market,09:00 AM,67
+Yeshwanthpur,Majestic,07:30 AM,74
+Yeshwanthpur,Hebbal,08:20 AM,62
+Yeshwanthpur,MG Road,09:00 AM,71
+Kengeri,Majestic,08:20 AM,69
+Kengeri,Banashankari,07:30 AM,55
+Kengeri,MG Road,09:15 AM,63
+MG Road,Majestic,06:30 PM,83
+MG Road,Indiranagar,08:00 AM,58
+MG Road,Koramangala,09:00 AM,72
+Indiranagar,Whitefield,08:30 AM,65
+Indiranagar,Majestic,09:15 AM,80
+Koramangala,Silk Board,08:20 AM,86
+Koramangala,Majestic,09:00 AM,77
+Marathahalli,Whitefield,07:45 AM,66
+Jayanagar,Majestic,08:30 AM,74
