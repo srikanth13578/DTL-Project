@@ -1,6 +1,6 @@
-# FocusFlowPro: Advanced Analytical Dashboard
+# FocusFlowPro: Public Transport Overcrowding & Route Analytics Dashboard
 
-An interactive, data-driven analytical web application built for the Continuous Internal Evaluation (CIE). **FocusFlowPro** provides optimized workflow visualization, route data processing, and user performance telemetry through a sleek, modernized web dashboard.
+An interactive, data-driven web application built for the Continuous Internal Evaluation (CIE). **FocusFlowPro** provides real-time simulation and analytical tracking of commuter density, vehicle capacity optimization, and route congestion metrics to help manage public transport overcrowding.
 
 ---
 
@@ -10,10 +10,10 @@ To ensure a structured development cycle, the project features are divided into 
 
 | Feature Status | Module | Description | Target Evaluation |
 | :--- | :--- | :--- | :--- |
-| 🟢 **Live** | Analytical Dashboard | Interactive tracking metrics, data ingestion pipelines, and visual layout. | **CIE Milestone** |
-| 🟢 **Live** | Routing Core | Dynamic dataset mapping powered by underlying structured `routes.csv`. | **CIE Milestone** |
-| 🟡 *Planned* | Dynamic Booking Engine | Real-time seat allocation, scheduling management, and ticketing workflows. | **SEE Milestone** |
-| 🟡 *Planned* | GenAI-Powered Chatbot | Automated contextual assistant handling user queries and smart recommendations. | **SEE Milestone** |
+| 🟢 **Live** | Overcrowding Dashboard | Interactive occupancy metrics, live capacity alerts, and passenger density visualizations. | **CIE Milestone** |
+| 🟢 **Live** | Transport Routing Core | Dynamic route analysis and bus/train tracking powered by the underlying `routes.csv`. | **CIE Milestone** |
+| 🟡 *Planned* | Cloud Ticketing & Booking | Real-time seat allocation, digital ticketing workflows, and load-balancing schedules. | **SEE Milestone** |
+| 🟡 *Planned* | GenAI Commuter Assistant | Automated AI chatbot handling smart route recommendations and alternate transit suggestions. | **SEE Milestone** |
 
 ---
 
@@ -24,10 +24,13 @@ FocusFlowPro/
 │
 ├── app.py              # Main application logic and dashboard controller execution
 ├── requirements.txt    # Python environments and application dependencies
-├── routes.csv          # Local database mapping matrix for route tracking
-└── templates/          # Frontend layout matrices (HTML/CSS components)
+├── routes.csv          # Local database mapping transit routes, capacities, and occupancy data
+└── templates/          # Frontend layout matrices (HTML/CSS components for graphs and alerts)
 
-# Install required backend libraries
+# Navigate to the project directory
+cd FocusFlowPro
+
+# Step: Install all required backend dependency libraries
 pip install -r requirements.txt
 
 python app.py
